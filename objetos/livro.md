@@ -40,7 +40,7 @@ Estados: `Importando` · `Disponível`
 | — | Escolher um arquivo para importar | `Importando` | Leitor | O app copia o arquivo e começa a ler os metadados e o sumário. |
 | `Importando` | Leitura do arquivo termina bem e o livro ainda não está na biblioteca | `Disponível` | App | O livro aparece na biblioteca com título, autor e capa. Nenhuma narração é gerada nesse momento. Em arquivos do Project Gutenberg, a licença em inglês do começo e do fim do arquivo é retirada, e o livro começa no texto da obra. Decidido pelo Matheus em 12/11/2026. |
 | `Importando` | A impressão digital é igual à de um livro que já está na biblioteca | — | App | A cópia é descartada, o leitor vê um aviso de que o livro já está na biblioteca e o livro existente abre. Decidido pelo Matheus em 10/11/2026. |
-| `Importando` | Arquivo com DRM, corrompido ou em formato não aceito | — | App | O livro não entra na biblioteca e o leitor vê uma mensagem com o motivo. Texto das mensagens: no fluxo de importação. |
+| `Importando` | Arquivo com DRM, corrompido, em formato não aceito, grande demais ou PDF feito de imagens | — | App | O livro não entra na biblioteca e o leitor vê uma mensagem com o motivo. Texto das mensagens: no fluxo de importação. |
 | `Disponível` | Criar uma marcação | `Disponível` | Leitor | A marcação entra na lista de marcações do livro. |
 | `Disponível` | Excluir uma marcação | `Disponível` | Leitor | A marcação sai da lista. A posição atual não muda. |
 | `Disponível` | Excluir o livro, depois de confirmar | — | Leitor | Apaga o arquivo original, a posição, as marcações e todas as narrações do livro. O app sempre pede confirmação antes. Decidido pelo Matheus em 10/11/2026. |
@@ -52,6 +52,8 @@ Estados: `Importando` · `Disponível`
 - Não existem coleções, pastas nem etiquetas na V1: a biblioteca só importa e exclui. Decidido pelo Matheus em 10/11/2026.
 - Não existem destaques de texto nem anotações na V1, só marcações. Decidido pelo Matheus em 10/11/2026.
 - Arquivo com DRM não abre. A proteção impede qualquer leitor de terceiros de ler o arquivo, e o Traça não tenta contornar.
+- Limite de segurança: o arquivo pode ter até 200 MB e o livro até 2 milhões de palavras. Os números ficam bem acima de qualquer livro normal e só existem para um arquivo gigante não travar o app. A Ajuda não cita os números. Decidido pelo Matheus em 08/12/2026.
+- PDF feito de imagens das páginas (escaneado), sem texto por dentro, não abre: não há texto para a voz ler. Decidido pelo Matheus em 08/12/2026.
 
 ## Permissões
 

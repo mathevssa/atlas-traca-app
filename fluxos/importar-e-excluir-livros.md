@@ -69,7 +69,7 @@ O botão **Ajuda** (?) abre uma página que explica como colocar um livro no Tra
   - Passo 1: "Toque no +" · "Ele fica no topo da Biblioteca."
   - Passo 2: "Escolha o arquivo" · "O app Arquivos abre. Você pode escolher vários livros de uma vez."
   - Passo 3: "Pronto para ouvir" · "O livro aparece na Biblioteca. Toque nele para começar."
-- **Formatos aceitos**: EPUB, PDF, MOBI, AZW3, FB2, TXT e RTF. Aviso: "Livros com proteção não abrem" · "Livros comprados em lojas como Kindle e Apple Books costumam ter proteção contra cópia (DRM). Use arquivos sem proteção."
+- **Formatos aceitos**: EPUB, PDF, MOBI, AZW3, FB2, TXT e RTF. Aviso: "Livros com proteção não abrem" · "Livros comprados em lojas como Kindle e Apple Books costumam ter proteção contra cópia (DRM). Use arquivos sem proteção." Logo abaixo, no mesmo estilo: "PDFs escaneados não funcionam" · "Se o PDF é uma foto das páginas, não há texto para a voz ler. Prefira EPUB ou um PDF com texto." (aprovado em 08/12/2026)
 - **Salvar um livro no iPhone**: "O livro precisa estar no app Arquivos. Veja como levar ele até lá:"
   - "Baixado da internet" · "No Safari, toque no link do livro e em Baixar. Ele vai para a pasta Downloads, no app Arquivos."
   - "Recebido por e-mail ou mensagem" · "Toque no anexo, depois em Compartilhar e em Salvar em Arquivos."
@@ -81,6 +81,8 @@ O botão **Ajuda** (?) abre uma página que explica como colocar um livro no Tra
 - Arquivo corrompido: "Não conseguimos abrir este arquivo. Ele pode estar danificado. Tente baixar de novo."
 - Formato não aceito: "O Traça ainda não abre esse tipo de arquivo. Ele abre EPUB, PDF, MOBI, AZW3, FB2, TXT e RTF."
 - Livro repetido: "Este livro já está na sua biblioteca."
+- Arquivo grande demais (passou de 200 MB ou de 2 milhões de palavras, regra no [Livro](../objetos/livro.md#ciclo-de-vida)): "Este arquivo é grande demais para o Traça. Tente um arquivo menor ou o livro dividido em partes." Decidido pelo Matheus em 08/12/2026.
+- PDF feito de imagens: "Este PDF é feito de fotos das páginas, sem texto para a voz ler. Tente outra versão do livro, como EPUB." Decidido pelo Matheus em 08/12/2026.
 - Os avisos de erro de importação ficam na tela até o leitor fechar ou sair da biblioteca. Decidido pelo Matheus em 10/11/2026.
 - **Excluir livro**: título "Excluir este livro?", texto "As marcações dele também serão apagadas. Não dá para desfazer.", botões "Excluir" e "Cancelar".
 
