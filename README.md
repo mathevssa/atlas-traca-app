@@ -20,6 +20,13 @@ A especificação do Traça, um app de iOS para ler e ouvir os livros do própri
 - [Métricas e eventos da jornada](metricas.md) · o que medimos e para quê.
 - [Guia de marca](marca.md) · nome, cores, tipografia e ícone.
 
+## Documentos legais
+
+- [Política de Privacidade](legal/politica-de-privacidade.md) · os dados que o Traça usa, para quê e os direitos do leitor. Rascunho, em revisão jurídica.
+- [Termos de Uso](legal/termos-de-uso.md) · o acordo com o leitor: livros importados, voz, teste e assinatura. Rascunho, em revisão jurídica.
+
+Os dois ficam publicados em páginas do GitHub, abertas pelos links Termos e Privacidade da tela **Assinar**. Idade mínima: 18 anos. Decidido pelo Matheus em 08/12/2026.
+
 ## Pendências da entrega
 
 O que fica para resolver durante o desenvolvimento e antes de publicar na App Store. Quem desenvolve é o Claude, e cada item volta para o Matheus quando precisar de decisão.
@@ -38,6 +45,8 @@ O que fica para resolver durante o desenvolvimento e antes de publicar na App St
 | Abrir a conta de desenvolvedor da Apple como pessoa física, em nome do Matheus, que aparece como vendedor na App Store. Decidido pelo Matheus em 11/11/2026. | Antes da fase de conta e assinatura: o login com a Apple, as compras de teste e o TestFlight dependem dela | Matheus |
 | Conversar com um contador sobre abrir um CNPJ (ME) e migrar a conta da Apple para a empresa antes de a receita crescer. | Antes de a receita crescer | Matheus |
 | Consulta jurídica sobre direito autoral (converter o livro do usuário em áudio e guardar o arquivo no servidor do Traça) e LGPD (texto do livro enviado ao servidor de voz do Traça). | Antes da publicação | Matheus |
-| Política de privacidade e Termos de uso, com o que a consulta jurídica definir. | Antes da publicação | Claude escreve, Matheus aprova |
+| Levar a Política de Privacidade e os Termos de Uso (rascunho 0.1) à consulta jurídica e preencher o que está entre colchetes: responsável, CNPJ, endereço, e-mail de contato e encarregado de dados. | Antes da publicação | Matheus |
+| Definir o serviço que guarda as contas e os livros, e escrever o nome e o local dele na Política de Privacidade. | Na fase de conta e assinatura | Claude propõe, Matheus decide |
+| Guardar os registros de acesso do servidor por 6 meses, como a Política de Privacidade promete (o Google guarda 30 dias por padrão). | Antes da publicação | Claude |
 | Levar os fluxos de Desenhado para Pronto p/ dev, conferindo cada tela contra as regras do fluxo. | Antes de programar cada fluxo | Claude |
 
