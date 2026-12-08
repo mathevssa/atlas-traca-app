@@ -61,11 +61,11 @@ Desenhado no [canvas do Traça](https://claude.ai/artifact/Wf6LhNjyW8UGYz895H35J
 
 ### Ajuda
 
-O botão **Ajuda** (?) abre uma página que explica como colocar um livro no Traça. Texto aprovado pelo Matheus em 08/12/2026, exceto o título do destaque, que aguarda aprovação.
+O botão **Ajuda** (?) abre uma página que explica como colocar um livro no Traça. Texto aprovado pelo Matheus em 08/12/2026.
 
 - Topo: "Como trazer seus livros" · "O Traça lê em voz alta os ebooks que você já tem. Veja como colocar um livro aqui."
 - **Importar um livro**
-  - Destaque do Compartilhar: "O jeito mais rápido" (aguarda aprovação) · "De outro app: abra o arquivo, toque em Compartilhar e escolha o Traça."
+  - Destaque do Compartilhar: "O jeito mais prático" · "De outro app: abra o arquivo, toque em Compartilhar e escolha o Traça."
   - Passo 1: "Toque no +" · "Ele fica no topo da Biblioteca."
   - Passo 2: "Escolha o arquivo" · "O app Arquivos abre. Você pode escolher vários livros de uma vez."
   - Passo 3: "Pronto para ouvir" · "O livro aparece na Biblioteca. Toque nele para começar."
