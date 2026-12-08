@@ -79,6 +79,10 @@ Desenhado no [canvas do Traça](https://claude.ai/artifact/Wf6LhNjyW8UGYz895H35J
 - O leitor escolhe a voz antes do primeiro play. A primeira voz da lista vem pré-selecionada, para quem só quer confirmar. Decidido pelo Matheus em 10/11/2026.
 - O livro de amostra é *O Alienista*, de Machado de Assis, em domínio público, com a narração já gerada pelo Traça em todas as vozes. Ouvir a amostra não gasta os 5 minutos grátis e não tem limite de tempo. Decidido pelo Matheus em 10/11/2026.
 - O livro de amostra não conta como o livro importado antes do login: depois de ouvir a amostra, o leitor ainda pode importar um livro dele.
+- O texto da amostra é o da primeira edição em livro (*Papéis Avulsos*, 1882), em domínio público, com a grafia da época ("Itaguahy", "sciencia"). Ele vem dentro do app como EPUB, com os 13 capítulos e o sumário.
+- A amostra fica fora da **Biblioteca** do leitor: abre só pelo botão "Ouvir o livro de amostra" em **Boas-vindas**.
+- No player da amostra, o selo "Livro de amostra" fica no lugar do contador dos 5 minutos. "Escolher livro", no convite "Gostou da voz?", volta para **Boas-vindas** e abre o seletor de arquivos.
+- Enquanto a voz da Inworld não entra, a amostra toca com a voz provisória do iPhone, como os outros livros. A narração já gerada em todas as vozes continua pendente (README).
 
 ### Login e teste
 
