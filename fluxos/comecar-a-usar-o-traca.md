@@ -83,7 +83,7 @@ Desenhado no [canvas do Traça](https://claude.ai/artifact/Wf6LhNjyW8UGYz895H35J
 - *Vidas Secas* ainda tem direito autoral nos Estados Unidos até 2034. Por isso, e porque o app é todo em português do Brasil, o Traça sai só na App Store do Brasil. Decidido pelo Matheus em 08/12/2026. Para abrir outros países depois, a amostra precisa ficar escondida fora do Brasil ou ganhar um livro livre no mundo todo.
 - A amostra fica fora da **Biblioteca** do leitor: abre só pelo botão "Ouvir o livro de amostra" em **Boas-vindas**.
 - No player da amostra, o selo "Livro de amostra" fica no lugar do contador dos 5 minutos. "Escolher livro", no convite "Gostou da voz?", volta para **Boas-vindas** e abre o seletor de arquivos.
-- Enquanto a voz da Canora não entra, a amostra toca com a voz provisória do iPhone, como os outros livros. A narração já gerada nas duas vozes continua pendente (README).
+- Enquanto a narração já gerada nas duas vozes não vem dentro do app (README), a amostra é gerada no servidor de voz na hora de ouvir, como os outros livros.
 
 ### Login e teste
 
