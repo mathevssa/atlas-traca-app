@@ -16,7 +16,7 @@ prototipo: https://claude.ai/artifact/Wf6LhNjyW8UGYz895H35JL
 
 Desenhado no [canvas do Traça](https://claude.ai/artifact/Wf6LhNjyW8UGYz895H35JL), página "App V1", linha CON. Aprovado pelo Matheus em 10/11/2026.
 
-- **CON-001 · Conta** · conta, assinatura, notificações, crédito do livro de amostra, sair e excluir.
+- **CON-001 · Conta** · conta, assinatura, notificações, crédito do livro de amostra e da voz, Termos de Uso e Política de Privacidade, sair e excluir.
 - **CON-002 · Excluir conta** · painel de confirmação.
 - **CON-003 · Excluindo a conta** · o painel durante a exclusão.
 - **CON-004 · Conta · em teste** · a assinatura durante o teste grátis.
@@ -69,6 +69,15 @@ Decidido pelo Matheus em 10/11/2026.
 
 - Depois de **Notificações**, a seção "Sobre o livro de amostra" traz o texto "Vidas Secas, de Graciliano Ramos (1ª edição, 1938), em domínio público. Texto da Wikisource, com a grafia atualizada pelo Traça, sob a licença CC BY-SA 4.0." e os links "Wikisource" (a página do livro) e "CC BY-SA 4.0" (a licença), que abrem no Safari.
 - É o crédito que a licença da Wikisource pede pelo texto da amostra. Decidido pelo Matheus em 08/12/2026.
+
+### Crédito da voz
+
+- Logo depois, a seção "Sobre a voz" traz o texto "As vozes Beatriz e Rafael são do modelo Canora Portuguese, da EmpirioLabs, uma versão modificada do Kokoro-82M, da hexgrad, sob a licença Apache 2.0." e os links "Canora" (a página do modelo) e "Apache 2.0" (a licença), que abrem no Safari.
+- É o crédito que o aviso da licença da Canora pede. Decidido pelo Matheus em 08/12/2026.
+
+### Termos e privacidade
+
+- Antes de **Sair**, os links "Termos de Uso" e "Política de Privacidade" abrem os [documentos legais](../legal/termos-de-uso.md) no Safari. Decidido pelo Matheus em 08/12/2026.
 
 ## Estados de UI
 

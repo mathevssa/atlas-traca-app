@@ -25,7 +25,7 @@ A especificação do Traça, um app de iOS para ler e ouvir os livros do própri
 - [Política de Privacidade](legal/politica-de-privacidade.md) · os dados que o Traça usa, para quê e os direitos do leitor. Rascunho, em revisão jurídica.
 - [Termos de Uso](legal/termos-de-uso.md) · o acordo com o leitor: livros importados, voz, teste e assinatura. Rascunho, em revisão jurídica.
 
-Os dois ficam publicados em páginas do GitHub, abertas pelos links Termos e Privacidade da tela **Assinar**. Idade mínima: 18 anos. Decidido pelo Matheus em 08/12/2026.
+Os dois ficam publicados em páginas do GitHub, abertas pelos links da tela **Assinar**, dos painéis de login e da tela **Conta**. Idade mínima: 18 anos. Decidido pelo Matheus em 08/12/2026.
 
 ## Pendências da entrega
 
@@ -37,7 +37,6 @@ O que fica para resolver durante o desenvolvimento e antes de publicar na App St
 | Trocar os nomes de voz de exemplo (Clara, Davi, Helena, Rafael) por Beatriz e Rafael, as vozes da Canora, no canvas. No app já estão. | Antes da conferência das telas | Claude |
 | Trocar os logos de referência pelos componentes oficiais: o botão nativo de Entrar com a Apple e o asset oficial do Google. | No desenvolvimento do login | Claude |
 | Gerar a narração do livro de amostra, *Vidas Secas*, nas duas vozes, Beatriz e Rafael. | Com o servidor de voz pronto | Claude |
-| Crédito da Canora na tela **Conta**: a licença Apache 2.0 pede que o app leve o aviso dos autores (EmpirioLabs, a partir do Kokoro-82M da hexgrad). | Antes da publicação | Claude propõe o texto, Matheus aprova |
 | Estudar a Canora rodando dentro do iPhone, sem servidor. Falta uma conversão de pronúncia própria: a do modelo usa o programa espeak-ng, de licença GPL, que não pode ir dentro de um app da App Store. | Depois da V1 | Claude |
 | Baixar o custo da voz, hoje perto de R$ 1 por hora ouvida: uma máquina ligada o tempo todo quando houver assinantes, que cobra menos por segundo, ou uma versão mais leve do programa que roda o modelo. | Quando houver assinantes | Claude propõe, Matheus decide |
 | Publicar só na App Store do Brasil: marcar apenas o Brasil na disponibilidade do App Store Connect. Decidido pelo Matheus em 08/12/2026, porque o app é todo em português do Brasil e *Vidas Secas* tem direito autoral nos EUA até 2034. | Ao cadastrar o app na App Store | Claude |
