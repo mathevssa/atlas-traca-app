@@ -57,6 +57,23 @@ Desenhado no [canvas do Traça](https://claude.ai/artifact/Wf6LhNjyW8UGYz895H35J
 - **Excluir livro** sempre avisa que as marcações do livro também serão apagadas.
 - A **Biblioteca** tem uma busca por título e autor, logo abaixo do título da tela. O resultado filtra a lista enquanto o leitor digita, sem precisar confirmar. Enquanto busca, "Continuar ouvindo" some e o botão "Cancelar" aparece ao lado do campo. Sem resultado, a tela diz "Nenhum livro encontrado", com o texto "Confira o nome ou importe o livro." e o botão "Importar livro". Decidido pelo Matheus em 10/11/2026.
 - Com a assinatura expirada, o botão de importar leva ao paywall de [Assinar o Traça](assinar-o-traca.md). Excluir continua liberado.
+- O topo da **Biblioteca** tem, da esquerda para a direita: o título, um grupo de vidro com **Ajuda** (?) e **Conta**, e o botão **+** (importar) sozinho na ponta direita, na cor do botão play, que é a cor principal da marca. Decidido pelo Matheus em 08/12/2026.
+
+### Ajuda
+
+O botão **Ajuda** (?) abre uma página que explica como colocar um livro no Traça. Texto aprovado pelo Matheus em 08/12/2026, exceto o título do destaque, que aguarda aprovação.
+
+- Topo: "Como trazer seus livros" · "O Traça lê em voz alta os ebooks que você já tem. Veja como colocar um livro aqui."
+- **Importar um livro**
+  - Destaque do Compartilhar: "O jeito mais rápido" (aguarda aprovação) · "De outro app: abra o arquivo, toque em Compartilhar e escolha o Traça."
+  - Passo 1: "Toque no +" · "Ele fica no topo da Biblioteca."
+  - Passo 2: "Escolha o arquivo" · "O app Arquivos abre. Você pode escolher vários livros de uma vez."
+  - Passo 3: "Pronto para ouvir" · "O livro aparece na Biblioteca. Toque nele para começar."
+- **Formatos aceitos**: EPUB, PDF, MOBI, AZW3, FB2, TXT e RTF. Aviso: "Livros com proteção não abrem" · "Livros comprados em lojas como Kindle e Apple Books costumam ter proteção contra cópia (DRM). Use arquivos sem proteção."
+- **Salvar um livro no iPhone**: "O livro precisa estar no app Arquivos. Veja como levar ele até lá:"
+  - "Baixado da internet" · "No Safari, toque no link do livro e em Baixar. Ele vai para a pasta Downloads, no app Arquivos."
+  - "Recebido por e-mail ou mensagem" · "Toque no anexo, depois em Compartilhar e em Salvar em Arquivos."
+  - "Guardado no computador" · "Coloque o arquivo no iCloud Drive pelo computador. Ele aparece no app Arquivos do iPhone."
 
 ### Mensagens
 
