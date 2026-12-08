@@ -77,13 +77,13 @@ Desenhado no [canvas do Traça](https://claude.ai/artifact/Wf6LhNjyW8UGYz895H35J
 ### Voz e livro de amostra
 
 - O leitor escolhe a voz antes do primeiro play. A primeira voz da lista vem pré-selecionada, para quem só quer confirmar. Decidido pelo Matheus em 10/11/2026.
-- O livro de amostra é *Vidas Secas*, de Graciliano Ramos, em domínio público no Brasil desde 2024, com a narração já gerada pelo Traça em todas as vozes. Ouvir a amostra não gasta os 5 minutos grátis e não tem limite de tempo. Decidido pelo Matheus em 10/11/2026; o livro trocou de *O Alienista* para *Vidas Secas* em 08/12/2026, porque não há *O Alienista* com grafia atual numa fonte de uso livre.
+- O livro de amostra é *Vidas Secas*, de Graciliano Ramos, em domínio público no Brasil desde 2024, com a narração já gerada pelo Traça nas duas vozes. Ouvir a amostra não gasta os 5 minutos grátis e não tem limite de tempo. Decidido pelo Matheus em 10/11/2026; o livro trocou de *O Alienista* para *Vidas Secas* em 08/12/2026, porque não há *O Alienista* com grafia atual numa fonte de uso livre.
 - O livro de amostra não conta como o livro importado antes do login: depois de ouvir a amostra, o leitor ainda pode importar um livro dele.
 - O texto da amostra é o da 1.ª edição (José Olympio, 1938), transcrita pela Wikisource (CC BY-SA 4.0), com a grafia atualizada pelo Traça ("seccas" vira "secas", "Victoria" vira "Vitória"). Ele vem dentro do app como EPUB, com os 13 capítulos e o sumário. A licença pede que o Traça cite a Wikisource como fonte, o que a tela **Conta** faz ([Gerenciar a conta](gerenciar-a-conta.md#crédito-do-livro-de-amostra)), e a versão com a grafia atualizada fica sob a mesma licença.
 - *Vidas Secas* ainda tem direito autoral nos Estados Unidos até 2034. Por isso, e porque o app é todo em português do Brasil, o Traça sai só na App Store do Brasil. Decidido pelo Matheus em 08/12/2026. Para abrir outros países depois, a amostra precisa ficar escondida fora do Brasil ou ganhar um livro livre no mundo todo.
 - A amostra fica fora da **Biblioteca** do leitor: abre só pelo botão "Ouvir o livro de amostra" em **Boas-vindas**.
 - No player da amostra, o selo "Livro de amostra" fica no lugar do contador dos 5 minutos. "Escolher livro", no convite "Gostou da voz?", volta para **Boas-vindas** e abre o seletor de arquivos.
-- Enquanto a voz da Inworld não entra, a amostra toca com a voz provisória do iPhone, como os outros livros. A narração já gerada em todas as vozes continua pendente (README).
+- Enquanto a voz da Canora não entra, a amostra toca com a voz provisória do iPhone, como os outros livros. A narração já gerada nas duas vozes continua pendente (README).
 
 ### Login e teste
 
@@ -156,7 +156,7 @@ As telas usam os componentes do design system do canvas (página "Marca e design
 
 ## Definições pendentes
 
-- Em que ordem as vozes aparecem em **Escolher a voz**. · Matheus, depois do teste de escuta.
+- Qual das duas vozes, Beatriz ou Rafael, aparece primeiro em **Escolher a voz**. · Matheus.
 
 ## Fluxos conectados
 
