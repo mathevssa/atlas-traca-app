@@ -47,7 +47,7 @@ Desenhado no [canvas do Traça](https://claude.ai/artifact/Wf6LhNjyW8UGYz895H35J
 3. O livro é importado.
    - Deu certo: segue para **Escolher a voz**.
    - Deu errado (DRM, arquivo corrompido, formato não aceito): o leitor vê o motivo e volta para **Boas-vindas** para escolher outro arquivo.
-4. Em **Escolher a voz**, o leitor ouve a amostra de cada voz e escolhe uma. Ao confirmar, o player abre e a narração começa sozinha, do início do livro.
+4. Em **Escolher a voz**, o leitor ouve a amostra de cada voz e escolhe uma. A Beatriz aparece primeiro, já marcada, e o Rafael em seguida. Decidido pelo Matheus em 08/12/2026. Ao confirmar, o player abre e a narração começa sozinha, do início do livro.
 5. O leitor ouve com o texto acompanhando. Um contador mostra quanto resta dos 5 minutos grátis.
 6. Os 5 minutos acabam. A voz para no fim da frase e aparece **Fim dos 5 minutos · Entrar**, por cima do livro pausado.
 7. O leitor entra com a Apple ou o Google nesse mesmo painel.
@@ -153,10 +153,6 @@ As telas usam os componentes do design system do canvas (página "Marca e design
 ## Fora do escopo
 
 - Tutorial em várias telas antes de importar. O valor aparece ouvindo, não lendo explicação.
-
-## Definições pendentes
-
-- Qual das duas vozes, Beatriz ou Rafael, aparece primeiro em **Escolher a voz**. · Matheus.
 
 ## Fluxos conectados
 
