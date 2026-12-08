@@ -4,7 +4,7 @@ titulo: Narração
 definicao: O áudio de um trecho de cerca de 5 minutos de um livro, lido pela voz de IA. É gerado sob demanda, um trecho de cada vez, para o Traça só pagar pelo que o leitor de fato ouve.
 status: Pronto p/ dev
 alertas: []
-versao: 2.0
+versao: 2.1
 aprovado: 2026-12-08
 ---
 
@@ -19,7 +19,7 @@ aprovado: 2026-12-08
 | Atributo | Obrigatório | Regra |
 |---|---|---|
 | Livro | Sim | O [Livro](livro.md) a que pertence. |
-| Trecho | Sim | O pedaço do livro que esta narração lê. Começa onde a voz vai tocar: a posição atual ou o ponto do texto em que o leitor tocou. Termina perto dos 5 minutos de áudio, no fim de um parágrafo ou na virada de capítulo, o que vier antes, em qualquer formato. Se o leitor toca num ponto mais à frente, o que ficou para trás não é gerado: o próximo trecho começa no ponto tocado. Uma parte do livro que já tem narração `Pronta` não é gerada de novo. Decidido pelo Matheus em 10/11/2026 e revisto em 12/11/2026. |
+| Trecho | Sim | O pedaço do livro que esta narração lê. Começa onde a voz vai tocar: a posição atual ou o ponto do texto em que o leitor tocou. Termina perto dos 5 minutos de áudio, no fim de um parágrafo ou na virada de capítulo, o que vier antes, em qualquer formato. Se o leitor toca num ponto mais à frente, o que ficou para trás não é gerado: o próximo trecho começa no ponto tocado. Uma parte do livro que já tem narração `Pronta` não é gerada de novo. Decidido pelo Matheus em 10/11/2026 e revisto em 12/11/2026. Quando o play cai num ponto sem narração, o primeiro trecho é curto, perto de 20 segundos, e os seguintes vão dobrando de tamanho até os 5 minutos: o servidor de voz gera perto de 3 vezes mais rápido que o tempo do áudio, então a voz começa em poucos segundos e cada trecho fica pronto enquanto o anterior toca. Decidido pelo Matheus em 08/12/2026. |
 | Voz | Sim | A voz de IA usada, gerada pelo modelo Canora Portuguese (EmpirioLabs, licença Apache 2.0, livre para uso comercial) num servidor do próprio Traça. O modelo devolve o tempo de cada palavra junto com o áudio. O leitor escolhe entre as duas vozes em português do Brasil do modelo: Beatriz e Rafael. Decidido pelo Matheus em 08/12/2026, depois de ouvir um trecho e um capítulo inteiro de *Vidas Secas*: a qualidade serve para a V1 e o custo é de centavos por hora ouvida. Se o leitor troca de voz no meio de um livro, a voz nova vale a partir do próximo capítulo, para a voz não mudar no meio de um capítulo, e o app avisa o leitor disso na hora da troca. Decidido pelo Matheus em 10/11/2026. Em livro com um capítulo só, a voz nova começa no próximo trecho. Decidido pelo Matheus em 10/11/2026. |
 | Áudio | Sim, a partir de `Pronta` | O arquivo de áudio gerado, guardado no aparelho. |
 | Marcação de tempo | Sim, a partir de `Pronta` | O momento do áudio em que cada palavra ou frase é dita, para o texto na tela acompanhar a voz. |
