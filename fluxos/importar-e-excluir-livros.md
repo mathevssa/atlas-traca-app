@@ -69,7 +69,7 @@ O botão **Ajuda** (?) abre uma página que explica como colocar um livro no Tra
   - Passo 1: "Toque no +" · "Ele fica no topo da Biblioteca."
   - Passo 2: "Escolha o arquivo" · "O app Arquivos abre. Você pode escolher vários livros de uma vez."
   - Passo 3: "Pronto para ouvir" · "O livro aparece na Biblioteca. Toque nele para começar."
-- **Formatos aceitos**: EPUB, PDF, MOBI, AZW3, FB2, TXT e RTF. Aviso: "Livros com proteção não abrem" · "Livros comprados em lojas como Kindle e Apple Books costumam ter proteção contra cópia (DRM). Use arquivos sem proteção." Logo abaixo, no mesmo estilo: "PDFs escaneados não funcionam" · "Se o PDF é uma foto das páginas, não há texto para a voz ler. Prefira EPUB ou um PDF com texto." (aprovado em 08/12/2026)
+- **Formatos aceitos**: EPUB, PDF, MOBI, AZW3, FB2, TXT e RTF. Aviso: "Livros com proteção não abrem" · "Livros comprados em lojas como Kindle e Apple Books costumam ter proteção contra cópia (DRM). Use arquivos sem proteção." Logo abaixo, no mesmo estilo: "PDFs escaneados não funcionam" · "Se o PDF é uma foto das páginas, não há texto para a voz ler. Prefira EPUB ou um PDF com texto." (aprovado em 08/12/2026). Em seguida: "Até 200 MB por arquivo" · "E até 2 milhões de palavras por livro, bem mais que qualquer livro comum." (pedido do Matheus em 08/12/2026; texto aguarda aprovação)
 - **Salvar um livro no iPhone**: "O livro precisa estar no app Arquivos. Veja como levar ele até lá:"
   - "Baixado da internet" · "No Safari, toque no link do livro e em Baixar. Ele vai para a pasta Downloads, no app Arquivos."
   - "Recebido por e-mail ou mensagem" · "Toque no anexo, depois em Compartilhar e em Salvar em Arquivos."

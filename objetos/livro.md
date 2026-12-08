@@ -52,7 +52,7 @@ Estados: `Importando` · `Disponível`
 - Não existem coleções, pastas nem etiquetas na V1: a biblioteca só importa e exclui. Decidido pelo Matheus em 10/11/2026.
 - Não existem destaques de texto nem anotações na V1, só marcações. Decidido pelo Matheus em 10/11/2026.
 - Arquivo com DRM não abre. A proteção impede qualquer leitor de terceiros de ler o arquivo, e o Traça não tenta contornar.
-- Limite de segurança: o arquivo pode ter até 200 MB e o livro até 2 milhões de palavras. Os números ficam bem acima de qualquer livro normal e só existem para um arquivo gigante não travar o app. A Ajuda não cita os números. Decidido pelo Matheus em 08/12/2026.
+- Limite de segurança: o arquivo pode ter até 200 MB e o livro até 2 milhões de palavras. Os números ficam bem acima de qualquer livro normal e só existem para um arquivo gigante não travar o app. Decidido pelo Matheus em 08/12/2026; a Ajuda cita os dois números, também a pedido dele no mesmo dia.
 - PDF feito de imagens das páginas (escaneado), sem texto por dentro, não abre: não há texto para a voz ler. Decidido pelo Matheus em 08/12/2026.
 
 ## Permissões
