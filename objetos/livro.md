@@ -29,7 +29,7 @@ aprovado: 2026-11-10
 | Marcações | Não | Lista de pontos do livro que o leitor salvou para voltar depois. Cada marcação guarda a posição, o capítulo e a data em que foi criada. A marcação não tem nota nem cor e não serve para mais nada além de voltar ao ponto. Decidido pelo Matheus em 10/11/2026. |
 | Importado em | Sim | Data e hora da importação, gerada pelo app. |
 | Aberto em | Não | Data e hora da última vez que o leitor abriu o livro. Vazio até a primeira abertura. A biblioteca ordena os livros por este campo, do mais recente para o mais antigo; livro nunca aberto usa a data de importação. Decidido pelo Matheus em 10/11/2026. |
-| Tempo restante | Sim | O "faltam X" mostrado na biblioteca e no player. É uma estimativa feita pelo número de palavras que faltam e pela velocidade escolhida, porque a narração ainda não foi gerada. Decidido pelo Matheus em 10/11/2026. |
+| Tempo restante | Sim | O "faltam X" mostrado na biblioteca e no player. É uma estimativa feita pelo número de palavras que faltam e pela velocidade escolhida, porque a narração ainda não foi gerada. Aparece com o sinal de aproximado e com o h e o m colados ao número: "faltam ≈ 7h 28m", "≈ 37m". Decidido pelo Matheus em 10/11/2026 e em 08/12/2026. |
 
 ## Ciclo de vida
 
