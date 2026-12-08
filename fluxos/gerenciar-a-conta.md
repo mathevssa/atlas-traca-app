@@ -16,7 +16,7 @@ prototipo: https://claude.ai/artifact/Wf6LhNjyW8UGYz895H35JL
 
 Desenhado no [canvas do Traça](https://claude.ai/artifact/Wf6LhNjyW8UGYz895H35JL), página "App V1", linha CON. Aprovado pelo Matheus em 10/11/2026.
 
-- **CON-001 · Conta** · conta, assinatura, notificações, sair e excluir.
+- **CON-001 · Conta** · conta, assinatura, notificações, crédito do livro de amostra, sair e excluir.
 - **CON-002 · Excluir conta** · painel de confirmação.
 - **CON-003 · Excluindo a conta** · o painel durante a exclusão.
 - **CON-004 · Conta · em teste** · a assinatura durante o teste grátis.
@@ -64,6 +64,11 @@ Desenhado no [canvas do Traça](https://claude.ai/artifact/Wf6LhNjyW8UGYz895H35J
 - **Novidades por e-mail** começa desligado e só com ele ligado o Traça manda e-mail que não seja sobre a conta ou a assinatura.
 
 Decidido pelo Matheus em 10/11/2026.
+
+### Crédito do livro de amostra
+
+- Depois de **Notificações**, a seção "Sobre o livro de amostra" traz o texto "Vidas Secas, de Graciliano Ramos (1ª edição, 1938), em domínio público. Texto da Wikisource, com a grafia atualizada pelo Traça, sob a licença CC BY-SA 4.0." e os links "Wikisource" (a página do livro) e "CC BY-SA 4.0" (a licença), que abrem no Safari.
+- É o crédito que a licença da Wikisource pede pelo texto da amostra. Decidido pelo Matheus em 08/12/2026.
 
 ## Estados de UI
 
