@@ -30,10 +30,11 @@ aprovado: 2026-12-08
 
 Estados: `Gerando` · `Pronta` · `Com erro`
 
-Um trecho que ainda não tem narração simplesmente não tem registro. A geração só começa quando o leitor vai precisar do áudio.
+Um trecho que ainda não tem narração simplesmente não tem registro. A geração só começa quando o leitor vai precisar do áudio, com uma exceção: o primeiro minuto de cada livro importado, gerado na importação para o primeiro play começar na hora.
 
 | De | Evento | Para | Quem | Efeitos |
 |---|---|---|---|---|
+| — | O leitor importa um livro | `Gerando` | App | Gera cerca de 1 minuto do começo do livro nas duas vozes, Beatriz e Rafael, porque a voz ainda não foi escolhida. O trecho seguinte continua de onde esse minuto termina. Só acontece se o leitor pode gerar narração nova (ver Permissões) e há internet; se não der, nada aparece para o leitor e a geração normal vale no play. Decidido pelo Matheus em 08/12/2026. |
 | — | O leitor dá play, ou toca num ponto do texto, onde ainda não há narração | `Gerando` | Leitor | O texto do trecho vai para o servidor de voz do Traça. Cada geração ocupa o servidor. |
 | — | O trecho que está tocando chega perto do fim e o próximo não tem narração | `Gerando` | App | Gera o próximo trecho antes de ele começar, para a voz não parar na virada. Quanto antes começar: decisão técnica de quem construir, com uma condição: o áudio nunca para entre um trecho e outro quando há internet. |
 | `Gerando` | O servidor de voz devolve o áudio | `Pronta` | App | O áudio e a marcação de tempo ficam guardados no aparelho e tocam sem internet. |
@@ -46,7 +47,7 @@ Sem internet, o trecho com narração `Pronta` toca normalmente. Um trecho sem n
 
 ### O que NÃO tem, de propósito
 
-- Não existe geração do livro inteiro, nem na importação nem depois. A narração nasce aos poucos, só do que o leitor está ouvindo. Decidido pelo Matheus em 10/11/2026.
+- Não existe geração do livro inteiro, nem na importação nem depois. Na importação, só o primeiro minuto. A narração nasce aos poucos, só do que o leitor está ouvindo. Decidido pelo Matheus em 10/11/2026.
 - Não existe teto de horas de narração para quem tem assinatura na V1, nem visível nem escondido. O uso real é acompanhado nos primeiros meses (ver [Métricas](../metricas.md)) para decidir se entra um teto visível depois. Decidido pelo Matheus em 10/11/2026.
 
 ## Permissões
@@ -56,7 +57,7 @@ Sem internet, o trecho com narração `Pronta` toca normalmente. Um trecho sem n
 | Gerar narração nova | Só do livro importado e enquanto sobrar tempo dos 5 minutos, mesmo que o leitor pule para outro ponto ou passe de um capítulo para o outro | Sim | Não | Não |
 | Tocar uma narração `Pronta` | Sim | Sim | Sim | Não |
 
-Decidido pelo Matheus em 10/11/2026. A narração já gerada continua guardada quando a assinatura expira e volta a tocar se o leitor assinar de novo.
+Decidido pelo Matheus em 10/11/2026. O minuto gerado na importação não gasta os 5 minutos grátis: só conta o que o leitor ouve. A narração já gerada continua guardada quando a assinatura expira e volta a tocar se o leitor assinar de novo.
 
 ## Relacionamentos
 

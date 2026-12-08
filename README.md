@@ -27,7 +27,7 @@ O que fica para resolver durante o desenvolvimento e antes de publicar na App St
 | Pendência | Quando | Dono |
 |---|---|---|
 | Definir o painel administrativo: quem acessa, o que mostra (por exemplo, as horas geradas de [Métricas](metricas.md)) e se ele também gerencia as assinaturas. | Fase de conta e assinatura | Matheus |
-| Montar o servidor de voz com a Canora: recebe o texto do trecho e devolve o áudio com o tempo de cada palavra, frase a frase, para o primeiro play não demorar. O Matheus cria a conta no serviço de hospedagem; a chave fica fora dos repositórios. | Antes de ligar a voz no app | Claude, com o Matheus criando a conta |
+| Montar o servidor de voz com a Canora no Google Cloud Run, na região de São Paulo (decidido pelo Matheus em 08/12/2026: desliga sozinho sem uso, cobra por segundo e o texto do livro fica no Brasil): recebe o texto do trecho e devolve o áudio com o tempo de cada palavra, frase a frase, para o primeiro play não demorar. O Matheus cria a conta no serviço de hospedagem; a chave fica fora dos repositórios. | Antes de ligar a voz no app | Claude, com o Matheus criando a conta |
 | Trocar os nomes de voz de exemplo (Clara, Davi, Helena, Rafael) por Beatriz e Rafael, as vozes da Canora, no app e no canvas. | Junto com o servidor de voz | Claude |
 | Trocar os logos de referência pelos componentes oficiais: o botão nativo de Entrar com a Apple e o asset oficial do Google. | No desenvolvimento do login | Claude |
 | Gerar a narração do livro de amostra, *Vidas Secas*, nas duas vozes, Beatriz e Rafael. | Com o servidor de voz pronto | Claude |

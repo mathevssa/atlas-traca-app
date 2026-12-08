@@ -53,7 +53,7 @@ Desenhado no [canvas do Traça](https://claude.ai/artifact/Wf6LhNjyW8UGYz895H35J
 
 - Importar funciona pelo botão da **Biblioteca** e pelo "Compartilhar" do iOS. Os dois caminhos dão o mesmo resultado.
 - O leitor pode importar vários arquivos de uma vez pelo seletor do iOS. Cada um vira um card **Importando**.
-- Importar não gera narração. A voz só é gerada quando o leitor dá play.
+- Importar gera só o primeiro minuto do livro, nas duas vozes, para o primeiro play começar na hora. O resto da voz é gerado quando o leitor ouve. Regra completa em [Narração](../objetos/narracao.md#ciclo-de-vida). Decidido pelo Matheus em 08/12/2026.
 - **Excluir livro** sempre avisa que as marcações do livro também serão apagadas.
 - A **Biblioteca** tem uma busca por título e autor, logo abaixo do título da tela. O resultado filtra a lista enquanto o leitor digita, sem precisar confirmar. Enquanto busca, "Continuar ouvindo" some e o botão "Cancelar" aparece ao lado do campo. Sem resultado, a tela diz "Nenhum livro encontrado", com o texto "Confira o nome ou importe o livro." e o botão "Importar livro". Decidido pelo Matheus em 10/11/2026.
 - Com a assinatura expirada, o botão de importar leva ao paywall de [Assinar o Traça](assinar-o-traca.md). Excluir continua liberado.
