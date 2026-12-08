@@ -18,7 +18,7 @@ Desenhado no [canvas do Traça](https://claude.ai/artifact/Wf6LhNjyW8UGYz895H35J
 
 - **OUV-001 · Player** · texto acompanhando a voz e a barra de controles em vidro.
 - **OUV-002 · Player · modo escuro** · fica para depois do MVP, que é sempre claro. Está no canvas só como referência.
-- **OUV-003 · Player · rolagem manual** · a pílula "Voltar para onde estou".
+- **OUV-003 · Player · rolagem manual** · a pílula "Acompanhar leitura".
 - **OUV-004 · Velocidade** · painel de velocidade de 0,75x a 2x.
 - **OUV-005 · Vozes** · painel de vozes com amostra.
 - **OUV-006 · Aviso de troca de voz** · "A nova voz começa no próximo capítulo.".
@@ -66,12 +66,12 @@ Desenhado no [canvas do Traça](https://claude.ai/artifact/Wf6LhNjyW8UGYz895H35J
 ### Barra de controles
 
 - A barra de controles fica a 10 pontos das bordas da tela, a mesma margem dos lados e de baixo. Decidido pelo Matheus em 08/12/2026.
-- O leitor pode recolher a barra tocando na alça do topo dela ou arrastando-a para a direita ou para baixo. Ela sai para a direita e vira uma aba presa na borda direita da tela, com o play e um botão com a seta para a esquerda. Tocar na seta ou arrastar a aba para a esquerda abre a barra de novo, entrando da direita para a esquerda. Nomes para o VoiceOver: "Recolher controles" e "Mostrar controles". Decidido pelo Matheus em 08/12/2026.
+- O leitor pode recolher a barra tocando na alça do topo dela ou arrastando-a para a direita ou para baixo. Ela sai para a direita e vira uma aba presa na borda direita da tela, com o play e um botão com a seta para a esquerda. Tocar na seta ou arrastar a aba para a esquerda abre a barra de novo, entrando da direita para a esquerda. Nomes para o VoiceOver: "Recolher controles" e "Mostrar controles". Depois de 15 segundos sem nenhum toque na tela, a barra se recolhe sozinha (menos com um painel aberto). Decidido pelo Matheus em 08/12/2026.
 
 ### Texto acompanhando
 
 - O texto rola sozinho, linha a linha, para manter a linha da palavra falada na parte de cima da tela, acima da barra de controles, e a palavra falada fica destacada. Ao abrir o **Player**, o texto já aparece no ponto onde o leitor parou. Decidido pelo Matheus em 08/12/2026.
-- Se o leitor rola o texto com o dedo, a rolagem automática para, e aparece um botão para voltar ao ponto da voz.
+- Se o leitor rola o texto com o dedo, a rolagem automática para, e aparece a pílula "Acompanhar leitura", que leva o texto de volta à linha falada e volta a seguir a voz. Com a barra recolhida, a pílula desce até a margem de baixo da tela. Decidido pelo Matheus em 08/12/2026.
 - Tocar numa frase leva a voz para o começo dela. Se o trecho daquela frase ainda não foi gerado, aparece "Preparando a voz".
 
 ### Controles
