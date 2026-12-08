@@ -125,6 +125,11 @@ As telas usam os componentes do design system do canvas (página "Marca e design
 
 - Coleções, pastas e etiquetas. Voltam quando a biblioteca de um leitor típico passar de umas 30 obras.
 - Editar título, autor ou capa.
+- Mandar um livro do computador direto para o app. Decidido pelo Matheus em 08/12/2026:
+  - Hoje já funcionam o "Compartilhar" e o AirDrop do Mac (que abre o livro no Traça).
+  - Próximo: uma pasta "Traça" no iCloud Drive. O leitor solta o livro nela pelo computador e ele aparece sozinho na Biblioteca. Depende da conta paga de desenvolvedor da Apple.
+  - Futuro: uma página de envio no computador, com login ou QR code. Depende de servidor próprio.
+  - Descartado: um endereço de e-mail exclusivo que recebe o livro, porque obriga o Traça a guardar arquivos dos leitores.
 
 ## Fluxos conectados
 
