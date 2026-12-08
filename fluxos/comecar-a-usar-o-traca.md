@@ -66,6 +66,14 @@ Desenhado no [canvas do Traça](https://claude.ai/artifact/Wf6LhNjyW8UGYz895H35J
 - Os 5 minutos contam o tempo em que a voz tocou, e não o áudio gerado. Antes do login, o app gera trechos do livro importado enquanto ainda sobrar tempo dos 5 minutos, mesmo que o leitor pule para outro ponto do livro ou passe de um capítulo para o outro. Decidido pelo Matheus em 10/11/2026 e revisto em 13/11/2026 e em 08/12/2026.
 - Os 5 minutos grátis valem uma vez por aparelho. Reinstalar o app não renova o tempo.
 
+### Como trazer seus livros
+
+- **Boas-vindas** tem o link "Como trazer seus livros", logo abaixo do cartão "Ouvindo agora". Ele abre **Como trazer seus livros** por cima de **Boas-vindas**. Decidido pelo Matheus em 08/12/2026.
+- **Como trazer seus livros** usa os textos da página de Ajuda da Biblioteca ([Importar e excluir livros](importar-e-excluir-livros.md#ajuda)), com duas trocas, porque aqui ainda não há o botão + nem a Biblioteca:
+  - Passo 1: "Toque em Escolher um livro do iPhone" · "O botão fica no fim desta tela."
+  - Passo 3: "Pronto para ouvir" · "Você escolhe a voz e o livro começa a tocar."
+- No fim da tela fica, fixo, o botão "Escolher um livro do iPhone", que fecha a página e abre o seletor de arquivos, como em **Boas-vindas**.
+
 ### Voz e livro de amostra
 
 - O leitor escolhe a voz antes do primeiro play. A primeira voz da lista vem pré-selecionada, para quem só quer confirmar. Decidido pelo Matheus em 10/11/2026.
@@ -89,7 +97,7 @@ Desenhado no [canvas do Traça](https://claude.ai/artifact/Wf6LhNjyW8UGYz895H35J
 
 ### Boas-vindas
 
-- **Ideal:** marca, uma frase do que o app faz e o botão para escolher um livro.
+- **Ideal:** marca, uma frase do que o app faz, o link "Como trazer seus livros" e o botão para escolher um livro.
 - **Vazio:** não se aplica.
 - **Erro:** a mensagem do motivo da importação que falhou, acima do botão.
 - **Parcial:** não se aplica.
@@ -130,6 +138,8 @@ As telas usam os componentes do design system do canvas (página "Marca e design
 - **CMC-009** · Livro de amostra
 - **CMC-010** · Entrar · Já tenho conta
 - **CMC-011** · Biblioteca antes do login
+- **CMC-012** · Boas-vindas com o link de ajuda
+- **CMC-013** · Como trazer seus livros
 
 ## Dentro do escopo
 
