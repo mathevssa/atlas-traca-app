@@ -51,7 +51,7 @@ Desenhado no [canvas do Traça](https://claude.ai/artifact/Wf6LhNjyW8UGYz895H35J
 3. Enquanto ouve, o leitor pode:
    - pausar e continuar;
    - voltar ou avançar 15 segundos;
-   - arrastar a barra de progresso do capítulo;
+   - arrastar a barra de progresso do livro;
    - tocar numa frase do texto para a voz ir até ela;
    - mudar a velocidade, a voz ou ligar o timer de sono;
    - abrir **Capítulos** e ir para outro capítulo;
@@ -60,6 +60,8 @@ Desenhado no [canvas do Traça](https://claude.ai/artifact/Wf6LhNjyW8UGYz895H35J
 5. O livro termina, o timer de sono para a voz, ou o leitor pausa. A posição fica salva.
 
 ## Regras
+
+- A barra de progresso do **Player** e a da tela bloqueada mostram o livro inteiro: o tempo já ouvido à esquerda e o "faltam" do livro à direita, estimados pelo número de palavras e pela velocidade escolhida, como o [Tempo restante](../objetos/livro.md). Não mostram o trecho que está gerado. O que falta do capítulo fica em **Capítulos**. Decidido pelo Matheus em 08/12/2026.
 
 ### Texto acompanhando
 
@@ -96,7 +98,7 @@ Desenhado no [canvas do Traça](https://claude.ai/artifact/Wf6LhNjyW8UGYz895H35J
 
 ### Player
 
-- **Ideal:** texto com a palavra falada destacada, barra de progresso do capítulo e controles.
+- **Ideal:** texto com a palavra falada destacada, barra de progresso do livro e controles.
 - **Vazio:** não se aplica.
 - **Erro:** a geração falhou depois das 3 tentativas: "Não deu para preparar a voz deste trecho agora.", com o botão "Tentar de novo". Sem internet e sem trecho pronto: "Você está sem internet. Conecte o iPhone para continuar ouvindo."
 - **Parcial:** o trecho atual está pronto e o próximo ainda está sendo gerado: nada aparece, a não ser que a voz chegue ao fim do trecho antes; aí mostra "Preparando a voz".
