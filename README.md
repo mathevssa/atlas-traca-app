@@ -30,7 +30,8 @@ O que fica para resolver durante o desenvolvimento e antes de publicar na App St
 | Teste de escuta da voz: Inworld TTS-2 Flash contra o TTS-2, com trechos reais em sequência. Define o modelo padrão e a ordem das vozes em [Escolher a voz](fluxos/comecar-a-usar-o-traca.md#definições-pendentes). | Antes de fechar o servidor de voz | Claude prepara, Matheus decide |
 | Trocar os nomes de voz de exemplo (Clara, Davi, Helena, Rafael) pelas vozes reais em português do Brasil da Inworld. | Depois do teste de escuta | Claude |
 | Trocar os logos de referência pelos componentes oficiais: o botão nativo de Entrar com a Apple e o asset oficial do Google. | No desenvolvimento do login | Claude |
-| Gerar a narração do livro de amostra, *O Alienista*, em todas as vozes. | Depois do teste de escuta | Claude |
+| Gerar a narração do livro de amostra, *Vidas Secas*, em todas as vozes. | Depois do teste de escuta | Claude |
+| *Vidas Secas* tem direito autoral nos EUA até 2034: decidir se o app sai só na App Store do Brasil (recomendado, porque o app é todo em português do Brasil) ou se a amostra some fora do Brasil. Mostrar o crédito da Wikisource (CC BY-SA 4.0) num lugar do app, como a tela Conta. | Antes da publicação | Matheus decide, Claude faz |
 | Conferir na App Store se a faixa de R$ 429,90 existe para o Plano anual; se não, usar R$ 399,90. | Ao cadastrar os produtos na App Store | Claude |
 | Abrir a conta de desenvolvedor da Apple como pessoa física, em nome do Matheus, que aparece como vendedor na App Store. Decidido pelo Matheus em 11/11/2026. | Antes da fase de conta e assinatura: o login com a Apple, as compras de teste e o TestFlight dependem dela | Matheus |
 | Conversar com um contador sobre abrir um CNPJ (ME) e migrar a conta da Apple para a empresa antes de a receita crescer. | Antes de a receita crescer | Matheus |
